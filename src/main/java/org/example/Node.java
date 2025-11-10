@@ -1,6 +1,6 @@
 package org.example;
 
-public class Node {
+class Node {
     private int iData;
 
     public Node(int key) {
